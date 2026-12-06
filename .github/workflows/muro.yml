@@ -17,14 +17,14 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Muro claro
-        uses: verdux0/github-wall@v1
+        uses: verdux0/github-wall@main
         with:
           theme: light
           template: list
           max: 5
           output: muro-light.svg
       - name: Muro oscuro
-        uses: verdux0/github-wall@v1
+        uses: verdux0/github-wall@main
         with:
           theme: dark
           template: list
