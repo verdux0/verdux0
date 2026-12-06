@@ -311,6 +311,32 @@
 <br>
 
 
+<h2 align="center">💬 MI MURO</h2>
+
+<div align="center">
+  <p>Deja un comentario público en mi perfil, firmado con tu cuenta de GitHub. Aparecerá aquí cuando lo apruebe.</p>
+
+<details>
+  <summary><b>Ver el muro</b></summary>
+  <br>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./muro-dark.svg">
+    <img alt="Muro de comentarios de verdux0" src="./muro-light.svg">
+  </picture>
+</details>
+
+  <br>
+
+  <a href="https://github.com/verdux0/verdux0/issues/new?template=muro.yml" target="_blank">
+    <img src="https://img.shields.io/badge/Deja_tu_comentario-2f80ed?style=for-the-badge&logo=github&logoColor=white" alt="Deja tu comentario" height="40">
+  </a>
+</div>
+
+<br>
+<hr>
+<br>
+
+
 <h2 align="center">📬 CONTACTAME‼️ </h2>
 
 <div align="center">
