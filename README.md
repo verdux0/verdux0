@@ -1,33 +1,29 @@
-<h2 align="center">💬 MI MURO</h2>
+<h2 align="center">🧱 WALL 🧱</h2>
 
 <div align="center">
-  <p>Deja un comentario público en mi perfil, firmado con tu cuenta de GitHub. Aparecerá aquí cuando lo apruebe.</p>
-
-<details>
-  <summary><b>Ver el muro</b></summary>
   <br>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./muro-dark.svg">
-    <img alt="Muro de comentarios de verdux0" src="./muro-light.svg">
+    <img alt="verdux0's comment wall" src="./muro-light.svg">
   </picture>
-</details>
+
 
   <br>
-
+  <br>
   <a href="https://github.com/verdux0/verdux0/issues/new?template=muro.yml" target="_blank">
-    <img src="https://img.shields.io/badge/Deja_tu_comentario-2f80ed?style=for-the-badge&logo=github&logoColor=white" alt="Deja tu comentario" height="40">
+    <img src="https://img.shields.io/badge/Leave_a_comment-2f80ed?style=for-the-badge&logo=github&logoColor=white" alt="Leave a comment" height="40">
   </a>
-  <p><sub>Hecho con <a href="https://github.com/verdux0/github-wall">github-wall</a>, mi GitHub Action.</sub></p>
+  <p><sub>Made with <a href="https://github.com/verdux0/github-wall-template">github-wall</a>, my GitHub Action.</sub></p>
 </div>
-
+<br>
 <div align="center">
-  <!-- Botones de Contacto Directo -->
+  <!-- Direct contact buttons -->
   <a href="mailto:verdeguertrabajo@gmail.com" target="_blank">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Enviar Correo" height="45">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"  width="200" alt="Send email" height="55">
   </a>
   &nbsp;&nbsp;&nbsp;
   <a href="https://linkedin.com/in/alvaro-verdeguer" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" height="45">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"  width="200" alt="LinkedIn" height="55">
   </a>
 </div>
 
@@ -35,7 +31,7 @@
 <hr>
 <br>
 
-<!-- Versión en Español -->
+<!-- Spanish version -->
 <details align="left">
   <summary><strong>🇪🇸 SOBRE MÍ</strong></summary>
   <br>
@@ -69,7 +65,7 @@
 
 <br>
 
-<!-- Versión en Inglés -->
+<!-- English version -->
 <details align="left">
   <summary><strong>🇬🇧 ABOUT ME</strong></summary>
   <br>
@@ -106,7 +102,7 @@
 
 <div align="center">
   <img src="https://web.archive.org/web/20090727211214/http://www.geocities.com/francesconestela/bignerd.gif" alt="nerd" width="50px">
-  <h3>🛠️ Arsenal Tecnológico</h3>
+  <h3>🛠️ Tech Arsenal</h3>
 </div>
 
 <div align="center">
@@ -117,7 +113,7 @@
       <th colspan="2" align="center">🎨 Frontend & UI</th>
     </tr>
     <tr>
-      <td align="center"><strong>Aprendido</strong></td>
+      <td align="center"><strong>Learned</strong></td>
       <td align="center">
         <img src="https://img.shields.io/badge/HTML5-E34F26?style=plastic&logo=html5&logoColor=white" />
         <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=plastic&logo=javascript&logoColor=black" />
@@ -127,7 +123,7 @@
       </td>
     </tr>
     <tr>
-      <td align="center"><strong>En Proceso</strong></td>
+      <td align="center"><strong>In Progress</strong></td>
       <td align="center">
         <img src="https://img.shields.io/badge/Laravel-FF2D20?style=plastic&logo=laravel&logoColor=white" />
         <img src="https://img.shields.io/badge/React-20232A?style=plastic&logo=react&logoColor=61DAFB" />
@@ -144,7 +140,7 @@
       <th colspan="2" align="center">⚙️ Backend & Scripting</th>
     </tr>
     <tr>
-      <td align="center"><strong>Aprendido</strong></td>
+      <td align="center"><strong>Learned</strong></td>
       <td align="center">
         <img src="https://img.shields.io/badge/Python-3776AB?style=plastic&logo=python&logoColor=white" />
         <img src="https://img.shields.io/badge/Django-092E20?style=plastic&logo=django&logoColor=white" />
@@ -155,7 +151,7 @@
       </td>
     </tr>
     <tr>
-      <td align="center"><strong>En Proceso</strong></td>
+      <td align="center"><strong>In Progress</strong></td>
       <td align="center">
         <img src="https://img.shields.io/badge/Node.js-43853D?style=plastic&logo=node.js&logoColor=white" />
       </td>
@@ -167,9 +163,9 @@
   <!-- Tools & Data Table -->
   <table>
     <tr>
-      <th align="center">🗄️ BBDD</th>
-      <th align="center">🔧 Herramientas & DevOps</th>
-      <th align="center">🖌️ Diseño</th>
+      <th align="center">🗄️ Databases</th>
+      <th align="center">🔧 Tools & DevOps</th>
+      <th align="center">🖌️ Design</th>
     </tr>
     <tr>
       <td align="center" valign="top">
@@ -193,7 +189,7 @@
 
   <br>
   
-  <h3>🧠 Metodologías de trabajo</h3>
+  <h3>🧠 Work Methodologies</h3>
   <img src="https://img.shields.io/badge/Agile-E0E0E0?style=plastic&logo=scrumalliance&logoColor=black" alt="Agile">
   <img src="https://img.shields.io/badge/TDD-Test%20Driven%20Dev-green?style=plastic&logo=checkmarx&logoColor=white" alt="TDD">
 
@@ -204,55 +200,55 @@
 <br>
 <br>
 
-# $${\color{lightblue} MIS \space PROYECTOS!🎉 }$$
+# $${\color{lightblue} MY \space PROJECTS!🎉 }$$
 
 <div align="center">
-  <p>Pasado, presente y <strong>FUTURO</strong>.</p>
+  <p>Past, present and <strong>FUTURE</strong>.</p>
 </div>
 
 <br>
 
-## 📱 Móvil
+## 📱 Mobile
 
-| Proyecto | Descripción | Stack |
+| Project | Description | Stack |
 | :--- | :--- | :--- |
-| **📲 [Sendo](https://github.com/verdux0/Sendo)** *(repo privado por ahora)* | App Android para enviar archivos a otro móvil **sin internet**: crea su propia red Wi-Fi y quien recibe descarga desde el navegador. Versión 0.4.0, en desarrollo. | ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=plastic&logo=kotlin&logoColor=white) ![Android](https://img.shields.io/badge/Android-3DDC84?style=plastic&logo=android&logoColor=white) ![Ktor](https://img.shields.io/badge/Ktor-087CFA?style=plastic&logo=ktor&logoColor=white) |
+| **📲 [Sendo](https://github.com/verdux0/Sendo)** | Android app to send files to another phone **without internet**: it creates its own Wi-Fi network and the receiver downloads from the browser. Version 1.0.0 out now! | ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=plastic&logo=kotlin&logoColor=white) ![Android](https://img.shields.io/badge/Android-3DDC84?style=plastic&logo=android&logoColor=white) ![Ktor](https://img.shields.io/badge/Ktor-087CFA?style=plastic&logo=ktor&logoColor=white) |
 
-## 🎨 Imagen & Creatividad
+## 🎨 Image & Creativity
 
-| Proyecto | Descripción | Stack |
+| Project | Description | Stack |
 | :--- | :--- | :--- |
-| **🎛️ [circuitek](https://github.com/verdux0/circuitek)** · [Demo](https://verdux0.github.io/circuitek/) | Editor de fotos *glitch* que simula el *circuit bending* de una cámara. Todo se procesa en tu navegador. | ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=plastic&logo=typescript&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=plastic&logo=vite&logoColor=white) |
+| **🎛️ [circuitek](https://github.com/verdux0/circuitek)** · [Demo](https://verdux0.github.io/circuitek/) | *Glitch* photo editor that simulates camera *circuit bending*. Everything is processed in your browser. | ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=plastic&logo=typescript&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=plastic&logo=vite&logoColor=white) |
 
 ## 🌐 Web & Fullstack
 
-| Proyecto | Descripción | Stack |
+| Project | Description | Stack |
 | :--- | :--- | :--- |
-| **🏆 Mi Portfolio** | Ya existió una versión muy expandida con muchas funcionalidades, pero una corrupción de disco duro y una estafa de un proveedor hizo que perdiese el código. ¡AHORA me propongo crear una versión con React.js con **MÁS y MEJORES** funcionalidades y enfoque! | ![React](https://img.shields.io/badge/React-20232A?style=plastic&logo=react&logoColor=61DAFB) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=plastic&logo=docker&logoColor=white) ![Nginx](https://img.shields.io/badge/Nginx-009639?style=plastic&logo=nginx&logoColor=white) |
+| **🏆 My Portfolio** | Travel between my worlds in a lowpoly galaxy or use the boring list... | ![React](https://img.shields.io/badge/React-20232A?style=plastic&logo=react&logoColor=61DAFB) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=plastic&logo=docker&logoColor=white) ![Nginx](https://img.shields.io/badge/Nginx-009639?style=plastic&logo=nginx&logoColor=white) |
 
-## 🛠️ Herramientas & Scraping
+## 🛠️ Tools & Scraping
 
-| Proyecto | Descripción | Stack |
+| Project | Description | Stack |
 | :--- | :--- | :--- |
-| **[🎵 Makinamania Downloader](https://github.com/verdux0/MAKINAMANIA-downloader)** *(repo privado por ahora)* | Me gusta la música, y sobre todo la *makina* (género del levante español). Para recopilarla con calidad de forma eficiente, programé un scraper que analiza y genera un JSON con todos los POSTS relevantes del FORO MAKINAMANIA actualmente activo. | ![Java](https://img.shields.io/badge/Java-ED8B00?style=plastic&logo=openjdk&logoColor=white) ![Scraping](https://img.shields.io/badge/Jsoup-orange?style=plastic) |
+| **[🎵 Makinamania Downloader](https://github.com/verdux0/MAKINAMANIA-downloader)** | I love music, especially *makina* (a genre from Spain's east coast). To collect it efficiently and in good quality, I built a scraper that analyzes the MAKINAMANIA FORUM, still active today, and generates a JSON with all the relevant POSTS. | ![Java](https://img.shields.io/badge/Java-ED8B00?style=plastic&logo=openjdk&logoColor=white) ![Scraping](https://img.shields.io/badge/Jsoup-orange?style=plastic) |
 
-## ♻️ En refactorización
+## ♻️ Being Refactored
 
-| Proyecto | Descripción | Stack |
+| Project | Description | Stack |
 | :--- | :--- | :--- |
-| **📚 PDFLib** | Una aplicación web para organizar tus libros con una funcionalidad muy útil, extrae la información de los metadatos, ponle categoria al archivo y a volar. | ![Refactor](https://img.shields.io/badge/Status-Refactor-orange?style=plastic) ![PDF](https://img.shields.io/badge/Data-Extraction-lightgrey?style=plastic) |
+| **📚 PDFLib** | A web app to organize your books with a really handy feature: it extracts the info from the metadata, you give the file a category and off you go. | ![Refactor](https://img.shields.io/badge/Status-Refactor-orange?style=plastic) ![PDF](https://img.shields.io/badge/Data-Extraction-lightgrey?style=plastic) |
 
 <br>
 
 <details>
-  <summary><strong>📂 Otros proyectos</strong> <em>(repos privados mientras los reviso)</em></summary>
+  <summary><strong>📂 Other projects</strong> <em>(private repos while I review them)</em></summary>
   <br>
 
-| Proyecto | Descripción | Stack |
+| Project | Description | Stack |
 | :--- | :--- | :--- |
-| **🤐 [AnonChat](https://github.com/verdux0/anonchat)** | Chat anónimo seguro para canalizar quejas a RRHH protegiendo la identidad del empleado. | ![PHP](https://img.shields.io/badge/PHP-777BB4?style=plastic&logo=php&logoColor=white) ![API](https://img.shields.io/badge/API-005571?style=plastic&logo=swagger&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=plastic&logo=mysql&logoColor=white) ![Security](https://img.shields.io/badge/Security-Lock-red?style=plastic) |
-| **[🎨 CSS Tools](https://github.com/verdux0/flexbox-playground)** | *GUI* intuitiva para generar layouts en Grid, Flexbox y Float sin tocar código manualmente (pendiente de ser revisada). | ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=plastic&logo=css3&logoColor=white) ![JS](https://img.shields.io/badge/JS-F7DF1E?style=plastic&logo=javascript&logoColor=black) |
-| **💻 [ansi-html-tags](https://github.com/verdux0/ansi-html-tags)** | Script para cargar banners ASCII y estilos en terminales UNIX/Linux. | ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=plastic&logo=gnu-bash&logoColor=white) ![Unix](https://img.shields.io/badge/Unix-black?style=plastic&logo=linux) |
+| **🤐 [AnonChat](https://github.com/verdux0/anonchat)** | Secure anonymous chat to send complaints to HR while protecting the employee's identity. | ![PHP](https://img.shields.io/badge/PHP-777BB4?style=plastic&logo=php&logoColor=white) ![API](https://img.shields.io/badge/API-005571?style=plastic&logo=swagger&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=plastic&logo=mysql&logoColor=white) ![Security](https://img.shields.io/badge/Security-Lock-red?style=plastic) |
+| **[🎨 CSS Tools](https://github.com/verdux0/flexbox-playground)** | Intuitive *GUI* to generate Grid, Flexbox and Float layouts without writing code by hand (pending review). | ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=plastic&logo=css3&logoColor=white) ![JS](https://img.shields.io/badge/JS-F7DF1E?style=plastic&logo=javascript&logoColor=black) |
+| **💻 [ansi-html-tags](https://github.com/verdux0/ansi-html-tags)** | Script to load ASCII banners and styles in UNIX/Linux terminals. | ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=plastic&logo=gnu-bash&logoColor=white) ![Unix](https://img.shields.io/badge/Unix-black?style=plastic&logo=linux) |
 
 </details>
 
@@ -260,28 +256,28 @@
 <hr>
 <br>
 
-<h1 align="center">🎓 Formación & Certificaciones</h1>
+<h1 align="center">🎓 Education & Certifications</h1>
 
-### 📜 Certificación Oficial
+### 📜 Official Certification
 <div align="left" style="background-color: #f0f6fc; padding: 20px; border-radius: 10px; border-left: 5px solid #0e75b6;">
-  <h3 style="margin-top: 0;">🛡️ Ciberseguridad: Hacking Ético</h3>
-  <p><strong>Código Oficial:</strong> IFCD072PO | <strong>Duración:</strong> 300 Horas</p>
-  <p>Especialidad formativa avalada por el <strong>SEPE (Servicio Público de Empleo Estatal)</strong>.</p>
-  <p><em>Formación técnica superior centrada en auditoría de sistemas, test de intrusión, análisis de vulnerabilidades y defensa de redes bajo estándares oficiales del Ministerio de Trabajo.</em></p>
+  <h3 style="margin-top: 0;">🛡️ Cybersecurity: Ethical Hacking</h3>
+  <p><strong>Official Code:</strong> IFCD072PO | <strong>Duration:</strong> 300 Hours</p>
+  <p>Training specialty backed by <strong>SEPE (Spain's Public Employment Service)</strong>.</p>
+  <p><em>Advanced technical training focused on system auditing, penetration testing, vulnerability analysis and network defense, under official standards of the Spanish Ministry of Labor.</em></p>
 </div>
 
 <br>
 
 ### 🎖️ TryHackMe Achievements
 <div align="center">
-  <p>Hitos prácticos conseguidos en plataformas de entrenamiento ofensivo/defensivo.</p>
+  <p>Hands-on milestones earned on offensive/defensive training platforms.</p>
   
   <a href="https://tryhackme.com/p/Verduxo">
     <img src="https://tryhackme-badges.s3.amazonaws.com/Verduxo.png" alt="Your Image Badge" />
   </a>
   
   <br><br>
-<h3 align="center">🏆 Logros en TryHackMe</h3>
+<h3 align="center">🏆 TryHackMe Badges</h3>
 
 <div align="center">
   <table>
@@ -342,10 +338,10 @@
 
 <br>
 
-### ⚡ Formación Continua (Actualmente cursando)
-*   ⚛️ **React:** Familiarizandome con el entorno :D.
-*   ☁️ **AWS Academy:** Arquitectura Cloud general.
-*   🔒 **AWS Security:** Especialización en seguridad en la nube.
+### ⚡ Continuous Learning (Currently studying)
+*   ⚛️ **React:** Getting familiar with the ecosystem :D.
+*   ☁️ **AWS Academy:** General Cloud Architecture.
+*   🔒 **AWS Security:** Cloud security specialization.
 
 
 <br>
@@ -353,16 +349,16 @@
 <br>
 
 
-<h2 align="center">📬 CONTACTAME‼️ </h2>
+<h2 align="center">📬 CONTACT ME‼️ </h2>
 
 <div align="center">
-  <p>Estoy abierto a nuevas oportunidades y colaboraciones, si tienes alguna propuesta no seas tímido ;P .</p>
+  <p>I'm open to new opportunities and collaborations, so if you have a proposal, don't be shy ;P</p>
   
   <br>
 
-  <!-- Botones de Contacto Directo -->
+  <!-- Direct contact buttons -->
   <a href="mailto:verdeguertrabajo@gmail.com" target="_blank">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Enviar Correo" height="45">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Send email" height="45">
   </a>
   &nbsp;&nbsp;&nbsp;
   <a href="https://linkedin.com/in/alvaro-verdeguer" target="_blank">
