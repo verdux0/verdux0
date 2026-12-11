@@ -121,6 +121,10 @@
       <td align="center">
         <img src="https://img.shields.io/badge/HTML5-E34F26?style=plastic&logo=html5&logoColor=white" />
         <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=plastic&logo=javascript&logoColor=black" />
+        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=plastic&logo=typescript&logoColor=white" />
+        <img src="https://img.shields.io/badge/CSS3-1572B6?style=plastic&logo=css3&logoColor=white" />
+        <img src="https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=plastic&logo=tailwindcss&logoColor=white" />
+        <img src="https://img.shields.io/badge/Vite-646CFF?style=plastic&logo=vite&logoColor=white" />
         <img src="https://img.shields.io/badge/jQuery-0769AD?style=plastic&logo=jquery&logoColor=white" />
         <img src="https://img.shields.io/badge/AJAX-blue?style=plastic&logo=rss&logoColor=white" />
         <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=plastic&logo=bootstrap&logoColor=white" />
@@ -129,7 +133,6 @@
     <tr>
       <td align="center"><strong>En Proceso</strong></td>
       <td align="center">
-        <img src="https://img.shields.io/badge/Laravel-FF2D20?style=plastic&logo=laravel&logoColor=white" />
         <img src="https://img.shields.io/badge/React-20232A?style=plastic&logo=react&logoColor=61DAFB" />
         <img src="https://img.shields.io/badge/Vue.js-35495E?style=plastic&logo=vue.js&logoColor=4FC08D" />
       </td>
@@ -150,14 +153,32 @@
         <img src="https://img.shields.io/badge/Django-092E20?style=plastic&logo=django&logoColor=white" />
         <img src="https://img.shields.io/badge/FastAPI-005571?style=plastic&logo=fastapi&logoColor=white" />
         <img src="https://img.shields.io/badge/PHP-777BB4?style=plastic&logo=php&logoColor=white" />
+        <img src="https://img.shields.io/badge/Laravel-FF2D20?style=plastic&logo=laravel&logoColor=white" />
         <img src="https://img.shields.io/badge/Java-ED8B00?style=plastic&logo=openjdk&logoColor=white" />
+        <img src="https://img.shields.io/badge/Node.js-43853D?style=plastic&logo=node.js&logoColor=white" />
+        <img src="https://img.shields.io/badge/Express-000000?style=plastic&logo=express&logoColor=white" />
+        <img src="https://img.shields.io/badge/PowerShell-5391FE?style=plastic&logo=powershell&logoColor=white" />
+        <img src="https://img.shields.io/badge/Bash-4EAA25?style=plastic&logo=gnubash&logoColor=white" />
+        <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=plastic&logo=tensorflow&logoColor=white" />
         <img src="https://img.shields.io/badge/C++-00599C?style=plastic&logo=c%2B%2B&logoColor=white" />
       </td>
+    </tr>
+  </table>
+
+  <br>
+
+  <!-- Mobile Table -->
+  <table>
+    <tr>
+      <th colspan="2" align="center">📱 Móvil</th>
     </tr>
     <tr>
       <td align="center"><strong>En Proceso</strong></td>
       <td align="center">
-        <img src="https://img.shields.io/badge/Node.js-43853D?style=plastic&logo=node.js&logoColor=white" />
+        <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=plastic&logo=kotlin&logoColor=white" />
+        <img src="https://img.shields.io/badge/Android-3DDC84?style=plastic&logo=android&logoColor=white" />
+        <img src="https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=plastic&logo=jetpackcompose&logoColor=white" />
+        <img src="https://img.shields.io/badge/Ktor-087CFA?style=plastic&logo=ktor&logoColor=white" />
       </td>
     </tr>
   </table>
@@ -180,6 +201,8 @@
       <td align="center" valign="top">
         <img src="https://img.shields.io/badge/Git-F05032?style=plastic&logo=git&logoColor=white" /><br>
         <img src="https://img.shields.io/badge/Docker-2496ED?style=plastic&logo=docker&logoColor=white" /><br>
+        <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=plastic&logo=githubactions&logoColor=white" /><br>
+        <img src="https://img.shields.io/badge/Vitest-6E9F18?style=plastic&logo=vitest&logoColor=white" /><br>
         <img src="https://img.shields.io/badge/Linux-FCC624?style=plastic&logo=linux&logoColor=black" /><br>
         <img src="https://img.shields.io/badge/Heroku-430098?style=plastic&logo=heroku&logoColor=white" />
       </td>
