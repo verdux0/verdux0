@@ -239,7 +239,7 @@
 
 | Proyecto | Descripción | Stack |
 | :--- | :--- | :--- |
-| **📲 [Sendo](https://github.com/verdux0/Sendo)** *(repo privado por ahora)* | App Android para enviar archivos a otro móvil **sin internet**: crea su propia red Wi-Fi y quien recibe descarga desde el navegador. Versión 0.4.0, en desarrollo. | ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=plastic&logo=kotlin&logoColor=white) ![Android](https://img.shields.io/badge/Android-3DDC84?style=plastic&logo=android&logoColor=white) ![Ktor](https://img.shields.io/badge/Ktor-087CFA?style=plastic&logo=ktor&logoColor=white) |
+| **📲 [Sendo](https://github.com/verdux0/Sendo)** | App Android para enviar archivos a otro móvil **sin internet**: crea su propia red Wi-Fi y quien recibe descarga desde el navegador. Versión 0.4.0, en desarrollo. | ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=plastic&logo=kotlin&logoColor=white) ![Android](https://img.shields.io/badge/Android-3DDC84?style=plastic&logo=android&logoColor=white) ![Ktor](https://img.shields.io/badge/Ktor-087CFA?style=plastic&logo=ktor&logoColor=white) |
 
 ## 🎨 Imagen & Creatividad
 
@@ -257,7 +257,7 @@
 
 | Proyecto | Descripción | Stack |
 | :--- | :--- | :--- |
-| **[🎵 Makinamania Downloader](https://github.com/verdux0/MAKINAMANIA-downloader)** *(repo privado por ahora)* | Me gusta la música, y sobre todo la *makina* (género del levante español). Para recopilarla con calidad de forma eficiente, programé un scraper que analiza y genera un JSON con todos los POSTS relevantes del FORO MAKINAMANIA actualmente activo. | ![Java](https://img.shields.io/badge/Java-ED8B00?style=plastic&logo=openjdk&logoColor=white) ![Scraping](https://img.shields.io/badge/Jsoup-orange?style=plastic) |
+| **[🎵 Makinamania Downloader](https://github.com/verdux0/MAKINAMANIA-downloader)** | Me gusta la música, y sobre todo la *makina* (género del levante español). Para recopilarla con calidad de forma eficiente, programé un scraper que analiza y genera un JSON con todos los POSTS relevantes del FORO MAKINAMANIA actualmente activo. | ![Java](https://img.shields.io/badge/Java-ED8B00?style=plastic&logo=openjdk&logoColor=white) ![Scraping](https://img.shields.io/badge/Jsoup-orange?style=plastic) |
 
 ## ♻️ En refactorización
 
@@ -268,7 +268,7 @@
 <br>
 
 <details>
-  <summary><strong>📂 Otros proyectos</strong> <em>(repos privados mientras los reviso)</em></summary>
+  <summary><strong>📂 Otros proyectos</strong></summary>
   <br>
 
 | Proyecto | Descripción | Stack |
