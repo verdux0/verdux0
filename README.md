@@ -1,3 +1,40 @@
+<h2 align="center">💬 MI MURO</h2>
+
+<div align="center">
+  <p>Deja un comentario público en mi perfil, firmado con tu cuenta de GitHub. Aparecerá aquí cuando lo apruebe.</p>
+
+<details>
+  <summary><b>Ver el muro</b></summary>
+  <br>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./muro-dark.svg">
+    <img alt="Muro de comentarios de verdux0" src="./muro-light.svg">
+  </picture>
+</details>
+
+  <br>
+
+  <a href="https://github.com/verdux0/verdux0/issues/new?template=muro.yml" target="_blank">
+    <img src="https://img.shields.io/badge/Deja_tu_comentario-2f80ed?style=for-the-badge&logo=github&logoColor=white" alt="Deja tu comentario" height="40">
+  </a>
+  <p><sub>Hecho con <a href="https://github.com/verdux0/github-wall">github-wall</a>, mi GitHub Action.</sub></p>
+</div>
+
+<div align="center">
+  <!-- Botones de Contacto Directo -->
+  <a href="mailto:verdeguertrabajo@gmail.com" target="_blank">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Enviar Correo" height="45">
+  </a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://linkedin.com/in/alvaro-verdeguer" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" height="45">
+  </a>
+</div>
+
+<br>
+<hr>
+<br>
+
 <!-- Versión en Español -->
 <details align="left">
   <summary><strong>🇪🇸 SOBRE MÍ</strong></summary>
@@ -175,44 +212,49 @@
 
 <br>
 
+## 📱 Móvil
+
+| Proyecto | Descripción | Stack |
+| :--- | :--- | :--- |
+| **📲 [Sendo](https://github.com/verdux0/Sendo)** *(repo privado por ahora)* | App Android para enviar archivos a otro móvil **sin internet**: crea su propia red Wi-Fi y quien recibe descarga desde el navegador. Versión 0.4.0, en desarrollo. | ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=plastic&logo=kotlin&logoColor=white) ![Android](https://img.shields.io/badge/Android-3DDC84?style=plastic&logo=android&logoColor=white) ![Ktor](https://img.shields.io/badge/Ktor-087CFA?style=plastic&logo=ktor&logoColor=white) |
+
+## 🎨 Imagen & Creatividad
+
+| Proyecto | Descripción | Stack |
+| :--- | :--- | :--- |
+| **🎛️ [circuitek](https://github.com/verdux0/circuitek)** · [Demo](https://verdux0.github.io/circuitek/) | Editor de fotos *glitch* que simula el *circuit bending* de una cámara. Todo se procesa en tu navegador. | ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=plastic&logo=typescript&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=plastic&logo=vite&logoColor=white) |
+
 ## 🌐 Web & Fullstack
 
 | Proyecto | Descripción | Stack |
 | :--- | :--- | :--- |
 | **🏆 Mi Portfolio** | Ya existió una versión muy expandida con muchas funcionalidades, pero una corrupción de disco duro y una estafa de un proveedor hizo que perdiese el código. ¡AHORA me propongo crear una versión con React.js con **MÁS y MEJORES** funcionalidades y enfoque! | ![React](https://img.shields.io/badge/React-20232A?style=plastic&logo=react&logoColor=61DAFB) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=plastic&logo=docker&logoColor=white) ![Nginx](https://img.shields.io/badge/Nginx-009639?style=plastic&logo=nginx&logoColor=white) |
-| **🤐 [AnonChat](https://github.com/verdux0/anonchat-)** | Chat anónimo seguro para canalizar quejas a RRHH protegiendo la identidad del empleado. | ![PHP](https://img.shields.io/badge/PHP-777BB4?style=plastic&logo=php&logoColor=white) ![API](https://img.shields.io/badge/API-005571?style=plastic&logo=swagger&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=plastic&logo=mysql&logoColor=white) ![Security](https://img.shields.io/badge/Security-Lock-red?style=plastic) |
-| **[🎨 CSS Tools](https://github.com/verdux0/flexbox-playground)** | *GUI* intuitiva para generar layouts en Grid, Flexbox y Float sin tocar código manualmente (pendiente de ser revisada). | ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=plastic&logo=css3&logoColor=white) ![JS](https://img.shields.io/badge/JS-F7DF1E?style=plastic&logo=javascript&logoColor=black) |
-| **💻 [ansi-html-tags](https://github.com/verdux0/ansi-html-tags)** | Script para cargar banners ASCII y estilos en terminales UNIX/Linux. | ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=plastic&logo=gnu-bash&logoColor=white) ![Unix](https://img.shields.io/badge/Unix-black?style=plastic&logo=linux) |
-| **💻muro de reseñas** | ¿no sería increible poder ver las opiones de otros sobre el perfil que estas visitando? etapa conceptual | ![Vue.js](https://img.shields.io/badge/Vue.js-35495E?style=plastic&logo=vue.js&logoColor=4FC08D) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=plastic&logo=vercel&logoColor=white) |
 
-<br>
-
-## 🛠️ Herramientas de Sistema & Scraping
+## 🛠️ Herramientas & Scraping
 
 | Proyecto | Descripción | Stack |
 | :--- | :--- | :--- |
-| **[🎵 Makinamania Downloader](https://github.com/verdux0/MAKINAMANIA-downloader)** | Me gusta la música, y sobre todo la *makina* (género del levante español). Para recopilarla con calidad de forma eficiente, programé un scraper que analiza y genera un JSON con todos los POSTS relevantes del FORO MAKINAMANIA actualmente activo. | ![Java](https://img.shields.io/badge/Java-ED8B00?style=plastic&logo=openjdk&logoColor=white) ![Scraping](https://img.shields.io/badge/Jsoup-orange?style=plastic) |
-| **🚩 CTF Tools(lost media)** | Repositorio personal donde organizo y documento herramientas que utilizo para hacer CTFs. | ![Hacking](https://img.shields.io/badge/Hacking-Ethical-green?style=plastic&logo=hackthebox) ![Bash](https://img.shields.io/badge/Shell-Script-blue?style=plastic) |
+| **[🎵 Makinamania Downloader](https://github.com/verdux0/MAKINAMANIA-downloader)** *(repo privado por ahora)* | Me gusta la música, y sobre todo la *makina* (género del levante español). Para recopilarla con calidad de forma eficiente, programé un scraper que analiza y genera un JSON con todos los POSTS relevantes del FORO MAKINAMANIA actualmente activo. | ![Java](https://img.shields.io/badge/Java-ED8B00?style=plastic&logo=openjdk&logoColor=white) ![Scraping](https://img.shields.io/badge/Jsoup-orange?style=plastic) |
 
-<br>
-
-## 🤖 Primeros pasos en IA
-
-| Proyecto | Descripción | Stack |
-| :--- | :--- | :--- |
-| **🕵️‍♂️ Spam & Abuse Detector** | Clasificador de texto para moderación automática (se implementará próximamente en AnonChat). | ![Python](https://img.shields.io/badge/Python-3776AB?style=plastic&logo=python&logoColor=white) ![AI](https://img.shields.io/badge/AI-NLP-yellow?style=plastic) |
-| **[🔢 Number Detector](https://github.com/verdux0/MNIST-Web-Digit-Recognizer-CNN)** | Reconocimiento de dígitos manuscritos con interfaz web. | ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=plastic&logo=tensorflow&logoColor=white) ![Web](https://img.shields.io/badge/Web-Interface-blue?style=plastic) |
-| **🧠 Profile Readme Gen** | Proyecto que voy a desarrollar **100% con IA** para aplicar mis conocimientos sobre *prompt engineering*. El objetivo no es el resultado, sino el proceso. | ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=plastic&logo=openai&logoColor=white) ![Prompts](https://img.shields.io/badge/Prompt-Engineering-purple?style=plastic) |
-
-<br>
-
-## ♻️ Refactorización & WIP (Work in Progress)
+## ♻️ En refactorización
 
 | Proyecto | Descripción | Stack |
 | :--- | :--- | :--- |
 | **📚 PDFLib** | Una aplicación web para organizar tus libros con una funcionalidad muy útil, extrae la información de los metadatos, ponle categoria al archivo y a volar. | ![Refactor](https://img.shields.io/badge/Status-Refactor-orange?style=plastic) ![PDF](https://img.shields.io/badge/Data-Extraction-lightgrey?style=plastic) |
-| **📦 OrgaLib** | Modernizando el sistema de organización para bibliotecas físicas. | ![WIP](https://img.shields.io/badge/Status-WIP-yellow?style=plastic) ![Db](https://img.shields.io/badge/DB-Management-blue?style=plastic) |
-| **🖼️ MOD-T v2** | Evolución de un proyecto que se me ocurrió hacer en una tarde que sirve para crear tus propios filtros con IA, a ver si consigo incorporar la IA :P. | ![Python](https://img.shields.io/badge/Python-3776AB?style=plastic&logo=python&logoColor=white) ![JSON](https://img.shields.io/badge/Format-JSON-black?style=plastic) |
+
+<br>
+
+<details>
+  <summary><strong>📂 Otros proyectos</strong> <em>(repos privados mientras los reviso)</em></summary>
+  <br>
+
+| Proyecto | Descripción | Stack |
+| :--- | :--- | :--- |
+| **🤐 [AnonChat](https://github.com/verdux0/anonchat)** | Chat anónimo seguro para canalizar quejas a RRHH protegiendo la identidad del empleado. | ![PHP](https://img.shields.io/badge/PHP-777BB4?style=plastic&logo=php&logoColor=white) ![API](https://img.shields.io/badge/API-005571?style=plastic&logo=swagger&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=plastic&logo=mysql&logoColor=white) ![Security](https://img.shields.io/badge/Security-Lock-red?style=plastic) |
+| **[🎨 CSS Tools](https://github.com/verdux0/flexbox-playground)** | *GUI* intuitiva para generar layouts en Grid, Flexbox y Float sin tocar código manualmente (pendiente de ser revisada). | ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=plastic&logo=css3&logoColor=white) ![JS](https://img.shields.io/badge/JS-F7DF1E?style=plastic&logo=javascript&logoColor=black) |
+| **💻 [ansi-html-tags](https://github.com/verdux0/ansi-html-tags)** | Script para cargar banners ASCII y estilos en terminales UNIX/Linux. | ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=plastic&logo=gnu-bash&logoColor=white) ![Unix](https://img.shields.io/badge/Unix-black?style=plastic&logo=linux) |
+
+</details>
 
 <br>
 <hr>
@@ -305,32 +347,6 @@
 *   ☁️ **AWS Academy:** Arquitectura Cloud general.
 *   🔒 **AWS Security:** Especialización en seguridad en la nube.
 
-
-<br>
-<hr>
-<br>
-
-
-<h2 align="center">💬 MI MURO</h2>
-
-<div align="center">
-  <p>Deja un comentario público en mi perfil, firmado con tu cuenta de GitHub. Aparecerá aquí cuando lo apruebe.</p>
-
-<details>
-  <summary><b>Ver el muro</b></summary>
-  <br>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./muro-dark.svg">
-    <img alt="Muro de comentarios de verdux0" src="./muro-light.svg">
-  </picture>
-</details>
-
-  <br>
-
-  <a href="https://github.com/verdux0/verdux0/issues/new?template=muro.yml" target="_blank">
-    <img src="https://img.shields.io/badge/Deja_tu_comentario-2f80ed?style=for-the-badge&logo=github&logoColor=white" alt="Deja tu comentario" height="40">
-  </a>
-</div>
 
 <br>
 <hr>
